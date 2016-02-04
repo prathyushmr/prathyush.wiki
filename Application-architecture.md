@@ -1,1 +1,0 @@
-![](https://cloud.githubusercontent.com/assets/13328597/12812913/c78af712-cb5a-11e5-81bf-672709d8d357.png)
