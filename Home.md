@@ -1,1 +1,1 @@
-Welcome to the prathyush wiki!
+![](file:///C:/Users/pmram/Documents/im1.png)Welcome to the prathyush wiki!
